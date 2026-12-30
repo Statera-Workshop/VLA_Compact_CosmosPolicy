@@ -1,0 +1,17 @@
+{
+ "name": "rob4_cosmos_policy",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.4806,
+ "chance": 0.8008,
+ "first10_loss": 1.10857,
+ "last10_loss": 0.14093,
+ "gpu_h": 0.254,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 14:39",
+ "notes": "Cosmos Policy (2026): actions are written into the latent video sequence as extra frames and denoised by the video model itself; open loop, normalised actions; with the images of other frames 0.9707 (information); 14.4 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 5.3 GiB; seed 777"
+}
